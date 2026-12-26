@@ -1,13 +1,13 @@
 # Free offers in Canada
 
-Updated 2026-12-25. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-26. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
-## Truly Free (0)
+## Truly Free (2)
 
-Nothing here today.
+- [East Side Mario's free birthday dinner pasta + cake slice](https://www.eastsidemarios.com/en/faq.html)
+- [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 
-
-## Needs Checking (14)
+## Needs Checking (17)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -18,6 +18,10 @@ Nothing here today.
 - [Benjamin Moore Display Chips (paint colour chips)](https://www.benjaminmoore.com/en-ca/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+- [Canada Action free bumper stickers by mail](https://www.canadaaction.ca/bumper-stickers)
+  - data-flag: check what personal data it asks for
+- [COBS Club birthday cinnamon bun + half-birthday scone](https://www.cobsbread.com/pages/terms-conditions)
+  - data-flag: check what personal data it asks for
 - [Free 11-piece wedding stationery sample kit](https://www.vistaprint.ca/sample-kits/free-wedding-sample-kit)
   - missing: card_required (unknown is not no card)
   - missing: expiry
@@ -44,6 +48,8 @@ Nothing here today.
 - [Huggies Hug Box - free diapers and wipes](https://www.huggies.com/en-ca/conditions-apply)
   - missing: card_required (unknown is not no card)
   - data-flag: check what personal data it asks for
+- [Morning Breath Canada free sticker by email request](https://morning-breath.com/policies/terms-of-service)
+  - data-flag: check what personal data it asks for
 - [Parks Canada free admission for youth 17 and under](https://www.pc.gc.ca/voyage-travel/admission/jeunes-youth)
   - missing: card_required (unknown is not no card)
   - missing: expiry
@@ -53,7 +59,7 @@ Nothing here today.
   - missing: shipping_cost (unknown is not $0)
   - missing: expiry
 
-## Not Truly Free (26)
+## Not Truly Free (28)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -70,6 +76,13 @@ Nothing here today.
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [BzzAgent free product testing campaigns](https://budgetstylehub.com/en-us/bzzagent-how-it-works/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: verified_on_company_page (check the company page)
   - missing: expiry
   - data-flag: check what personal data it asks for
 - [Canoo - free/discounted admission to 2,000+ experiences for newcomers](https://canoo.ca/how-canoo-works)
@@ -96,6 +109,10 @@ Nothing here today.
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Cube free shirt + stickers for building first data model](https://cube.dev/swag)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
   - data-flag: check what personal data it asks for
 - [Denny's Canada free birthday Build Your Own Grand Slam](https://www.dennys.ca/promotions/free-birthday-breakfast/)
   - a purchase is needed
