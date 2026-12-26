@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy this file to profile.json and fill in YOUR details. profile.json is gitignored and never leaves your machine. The repo ships no one's information.",
+  "auto_claim": false,
+  "first_name": "",
+  "last_name": "",
+  "full_name": "",
+  "email": "",
+  "phone": "",
+  "address1": "",
+  "address2": "",
+  "city": "",
+  "province": "",
+  "postal_code": "",
+  "country": "Canada",
+  "company": ""
+}

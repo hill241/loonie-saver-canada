@@ -1,0 +1,200 @@
+# Free offers in Canada
+
+Updated 2026-12-25. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+
+## Truly Free (0)
+
+Nothing here today.
+
+
+## Needs Checking (14)
+
+- [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
+  - missing: card_required (unknown is not no card)
+- [Asana Advanced free trial, no credit card](https://help.asana.com/s/article/how-to-sign-up-for-a-free-asana-trial)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: canada_eligible proof
+  - missing: expiry
+- [Benjamin Moore Display Chips (paint colour chips)](https://www.benjaminmoore.com/en-ca/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free 11-piece wedding stationery sample kit](https://www.vistaprint.ca/sample-kits/free-wedding-sample-kit)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free fabric swatch kit (Classic/Bold/Signature/Outdoor/Contemporary)](https://rovelab.ca/products/free-fabric-swatches)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free printed 2027 Seed and Spring Bulb catalogues](https://www.veseys.com/ca/request-catalogue/)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free printed Growing Guide 2027](https://www.westcoastseeds.com/pages/request-catalogue)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free regular coffee or tea, up to 2/day at Swedish Restaurant](https://www.ikea.com/ca/en/ikea-family/benefits/free-regular-coffee-or-tea-for-ikea-family-members-pub0fa9a3e0/)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Free TENA sample kit (1-4 samples + brochure)](https://www.tena.ca/en/tena-samples)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Good Start Baby Club Ready for Baby Pack](https://goodstartbaby.ca/pages/baby-club)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Huggies Hug Box - free diapers and wipes](https://www.huggies.com/en-ca/conditions-apply)
+  - missing: card_required (unknown is not no card)
+  - data-flag: check what personal data it asks for
+- [Parks Canada free admission for youth 17 and under](https://www.pc.gc.ca/voyage-travel/admission/jeunes-youth)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Up to 10 free fabric swatches, free delivery in Canada](https://www.couchhaus.com/pages/free-swatches)
+  - missing: expiry
+- [Wave Starter free accounting/invoicing](https://www2.waveapps.com/accounting)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: expiry
+
+## Not Truly Free (26)
+
+- [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
+  - a purchase is needed
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Beauty Insider Birthday Gift (in-store, no purchase)](https://www.sephora.com/ca/en/beauty/loyalty-program)
+  - a purchase is needed
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+- [Butterly free product trials / brand communities](https://butterly.com/en/community/how-it-works)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Canoo - free/discounted admission to 2,000+ experiences for newcomers](https://canoo.ca/how-canoo-works)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Catit Santa Paws / Cuisine Prize Pack giveaway (My Cat Exclusive December 2026)](https://www.catit.com/catit-magazine/my-cat-exclusive-december-2026/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - data-flag: check what personal data it asks for
+- [CHARM free trial bag (via Canadian Dogs partnership)](https://canadiandogs.com/charm-pet-food-trial-bag/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Checkout 51 grocery cashback](https://support.checkout51.com/hc/en-us/articles/360019539813-How-to-use-the-app)
+  - a purchase is needed
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Denny's Canada free birthday Build Your Own Grand Slam](https://www.dennys.ca/promotions/free-birthday-breakfast/)
+  - a purchase is needed
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Dolly Parton's Imagination Library - free monthly book birth to age 5](https://imaginationlibrary.com/dolly-partons-imagination-library-celebrates-20-years-and-5-million-books-gifted-to-canadian-children/)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [First Book Canada - free membership / free and low-cost books for educators](https://firstbook.org/ca/en/start-here)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Free product tests (grocery, household, beauty)](https://www.hometesterclub.com/uk/en/faq)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Free product trials to try and review (beauty, food, household campaigns)](https://butterly.com/en/community/faq)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Home Depot Canada Kids Workshops - Build a Claw Machine Bank](https://www.homedepot.ca/en/home/ideas-how-to/workshops.html)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+- [Home Tester Club free product tests](https://www.hometesterclub.com/uk/en/faq)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [My Family Beginnings by Enfamil A+ - Basic (free tier)](https://www.enfamil.ca/pages/info-become-premium)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [MyBP sign-up: free appetizer dine-in + free Bandera Pizza Bread online](https://bostonpizza.com/en/frequently-asked-questions.html)
+  - a purchase is needed
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [P&G Good Everyday Canada coupons/offers](https://www.pg.ca/en-ca/blogs/pg-canada-launches-pg-good-everyday/)
+  - a purchase is needed
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [RONA Kiddos Workshops](https://www.rona.ca/en/kid-workshop)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - data-flag: check what personal data it asks for
+- [Seasonal free sample boxes (home, health, beauty, food)](https://www.samplesource.com/privacy.php)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Sephora Beauty Insider birthday gift (Canada/US)](https://www.sephora.com/ca/en/beauty/loyalty-program)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Similac Club - samples/coupons up to $300 value](https://www.similac.ca/en/similac-club)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Starbucks Rewards birthday treat (Canada)](https://www.starbucks.ca/rewards)
+  - a purchase is needed
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+- [Topbox Circle product testing missions](https://topboxcircle.com/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [tpl:map - free attraction passes with Toronto Public Library adult card](https://tpl.ca/using-the-library/services/map/)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Two single-serve WOWBUTTER samples](https://wowbutter.com/consumer-samples.htm)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: expiry
+- [Win Free Purina Pet Food For a Year contest](https://www.purina.ca/contest-rules)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - data-flag: check what personal data it asks for

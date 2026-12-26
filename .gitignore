@@ -1,0 +1,21 @@
+# Private working files. Never publish these.
+data/seen.json
+claims-log.md
+claims*.md
+.env
+*.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+profile.json
+claims-log.json

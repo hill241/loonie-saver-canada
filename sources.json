@@ -1,0 +1,100 @@
+[
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "Canadian Savers free samples",
+    "type": "aggregator-ca",
+    "url": "https://www.canadiansavers.ca/free-samples-canada/"
+  },
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "Canadian Free Stuff",
+    "type": "aggregator-ca",
+    "url": "https://www.canadianfreestuff.com/"
+  },
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "TrySpree Canada no-purchase",
+    "type": "aggregator-global-filtered",
+    "url": "https://www.tryspree.com/?sort=newest&country=CA&free=1&nohoops=1"
+  },
+  {
+    "cadence": "twice-weekly",
+    "country": "US+CA",
+    "name": "DollarBreak free stickers",
+    "type": "aggregator-global-filtered",
+    "url": "https://www.dollarbreak.com/free-stickers/"
+  },
+  {
+    "cadence": "twice-weekly",
+    "country": "US+CA",
+    "name": "DollarBreak free samples",
+    "type": "aggregator-global-filtered",
+    "url": "https://www.dollarbreak.com/free-samples/"
+  },
+  {
+    "cadence": "twice-weekly",
+    "country": "US+CA",
+    "name": "Freebies Lovers stickers",
+    "type": "aggregator-global-filtered",
+    "url": "https://freebieslovers.com/sticker-magnets/"
+  },
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "RedFlagDeals forums",
+    "type": "forum",
+    "url": "https://forums.redflagdeals.com/"
+  },
+  {
+    "cadence": "weekly",
+    "country": "global",
+    "name": "Swags for Developers (GitHub)",
+    "type": "github-list",
+    "url": "https://github.com/MrKrishnaAgarwal/Swags-for-Developers"
+  },
+  {
+    "cadence": "weekly",
+    "country": "global",
+    "name": "free-for-life (GitHub)",
+    "type": "github-list",
+    "url": "https://github.com/wdhdev/free-for-life"
+  },
+  {
+    "cadence": "weekly",
+    "country": "global",
+    "name": "freebies-hunt (GitHub)",
+    "type": "github-list",
+    "url": "https://github.com/foo-dogsquared/freebies-hunt"
+  },
+  {
+    "cadence": "weekly",
+    "country": "CA",
+    "name": "dealsFeedCanada (GitHub)",
+    "type": "github-list",
+    "url": "https://github.com/singularhum/dealsFeedCanada"
+  },
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "Free.ca",
+    "type": "aggregator-ca",
+    "url": "https://www.free.ca/"
+  },
+  {
+    "cadence": "daily",
+    "country": "CA",
+    "name": "SaveaLoonie",
+    "type": "aggregator-ca",
+    "url": "https://www.savealoonie.com/"
+  },
+  {
+    "cadence": "twice-weekly",
+    "country": "global",
+    "name": "r/freebies",
+    "type": "forum",
+    "url": "https://www.reddit.com/r/freebies/"
+  }
+]

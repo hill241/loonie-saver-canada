@@ -1,0 +1,66 @@
+[
+    {
+        "canada_eligible": true,
+        "canada_evidence": "Company page says catalogues ship free in Canada.",
+        "card_required": false,
+        "category": "catalogue",
+        "company": "Example Seeds",
+        "data_collected": "Name, mailing address, email",
+        "expiry": "2027-12-31",
+        "guaranteed_or_maybe": "guaranteed while supplies last",
+        "name": "Example seed catalogue",
+        "notes": "Example record. Copy the fields, then replace every value.",
+        "purchase_required": false,
+        "recorded_on": "2026-12-25",
+        "shipping_cost": 0,
+        "tags": [
+            "truly-free",
+            "canada-confirmed"
+        ],
+        "url": "https://example.com/request-catalogue",
+        "verified_on_company_page": true
+    },
+    {
+        "canada_eligible": true,
+        "canada_evidence": "Checkout accepts a Canadian postal code.",
+        "card_required": false,
+        "category": "swatches",
+        "company": "Example Furniture",
+        "data_collected": "Name, mailing address, email",
+        "expiry": "unknown",
+        "guaranteed_or_maybe": "guaranteed while supplies last",
+        "name": "Example fabric swatches",
+        "notes": "Example record. Free item, paid shipping, so it is not truly free.",
+        "purchase_required": false,
+        "recorded_on": "2026-12-25",
+        "shipping_cost": 4.99,
+        "tags": [
+            "shipping-fee",
+            "canada-confirmed"
+        ],
+        "url": "https://example.com/free-swatches",
+        "verified_on_company_page": true
+    },
+    {
+        "canada_eligible": true,
+        "canada_evidence": "Panel page lists Canada. Quebec excluded.",
+        "card_required": false,
+        "category": "product test",
+        "company": "Example Test Panel",
+        "data_collected": "Profile questions, mailing address if selected",
+        "expiry": "unknown",
+        "guaranteed_or_maybe": "apply-maybe",
+        "name": "Example product test",
+        "notes": "Example record. $0 if picked, but not everyone is picked.",
+        "purchase_required": false,
+        "recorded_on": "2026-12-25",
+        "shipping_cost": 0,
+        "tags": [
+            "truly-free",
+            "apply-maybe",
+            "data-flag"
+        ],
+        "url": "https://example.com/apply",
+        "verified_on_company_page": true
+    }
+]

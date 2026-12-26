@@ -1,0 +1,57 @@
+{
+    "core_daily": [
+        "\"free sample\" Canada mail",
+        "\"free samples by mail\" Canada",
+        "site:.ca \"free sample\" OR \"order a sample\"",
+        "inurl:/sample-request OR inurl:/request-a-sample site:.ca",
+        "\"free\" \"while supplies last\" Canada sample"
+    ],
+    "friday_stickers_swag": [
+        "\"free stickers\" \"Canadian address\"",
+        "free sticker pack Canada mail",
+        "tourism free map guide Canada mail",
+        "work gear sample Canada free",
+        "developer swag free Canada"
+    ],
+    "monday_food_household": [
+        "food \"free sample\" Canada",
+        "drink \"free sample\" Canada mail",
+        "household \"free sample\" Canada",
+        "cleaning product \"free sample\" Canada",
+        "\"try it free\" Canada grocery rebate"
+    ],
+    "saturday_panels_rebates_birthday": [
+        "\"product test\" Canada apply",
+        "sample box Canada apply free",
+        "\"mail-in rebate\" Canada free",
+        "\"100% cash back\" Canada",
+        "\"birthday freebie\" Canada no purchase"
+    ],
+    "sunday_library_gov_software": [
+        "\"order free publications\" site:canada.ca",
+        "library free pass Canada membership",
+        "free course Canada government",
+        "\"no credit card\" free trial Canada",
+        "free game this week Canada"
+    ],
+    "thursday_garden_home": [
+        "\"free seed catalog\" Canada",
+        "\"request a free catalog\" Canada",
+        "seed packet free Canada mail",
+        "<brand> \"free swatches\" Canada",
+        "paint colour chips free Canada"
+    ],
+    "tuesday_beauty_health": [
+        "skincare \"free sample\" Canada",
+        "beauty \"free sample\" Canada mail",
+        "fragrance sample Canada free mail",
+        "health sample kit Canada free",
+        "<brand> sample kit Canada"
+    ],
+    "wednesday_pet_baby_family": [
+        "pet food \"free sample\" Canada",
+        "baby club Canada free sample pack",
+        "kids free sample Canada mail",
+        "family \"free sample\" Canada"
+    ]
+}

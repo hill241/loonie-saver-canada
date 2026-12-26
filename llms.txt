@@ -1,0 +1,12 @@
+# Loonie Saver Canada
+
+> Daily hunt for anything free to grab in Canada, across the whole
+> internet and all companies, with strict truly-free checking.
+
+## Start here
+- [AI instructions](AI-INSTRUCTIONS.md): rules for any AI assistant
+- [Daily hunt](DAILY.md): core sweep, category rotation, report shape
+- [Strategy](STRATEGY.md): sources, search patterns, traps
+- [Checklist](CHECKLIST.md): 2-minute check before claiming
+- [Live offers](OFFERS.md): rolling list, updated daily
+- [Copy-paste prompt](PROMPT.md): works in ChatGPT, Claude, Gemini, Meta AI, any chatbot
