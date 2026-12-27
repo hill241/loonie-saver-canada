@@ -1,13 +1,16 @@
 # Free offers in Canada
 
-Updated 2026-12-26. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-27. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
-## Truly Free (2)
+## Truly Free (5)
 
+- [AI for All: Essentials for Canadians free course + digital badge](https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html)
 - [East Side Mario's free birthday dinner pasta + cake slice](https://www.eastsidemarios.com/en/faq.html)
+- [Free Missoula travel guide by mail](https://destinationmissoula.org/free-travel-guide)
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
+- [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (17)
+## Needs Checking (20)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -28,6 +31,10 @@ Updated 2026-12-26. This list changes daily. Offers expire, so check the company
 - [Free fabric swatch kit (Classic/Bold/Signature/Outdoor/Contemporary)](https://rovelab.ca/products/free-fabric-swatches)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+- [Free HRC Equality sticker by mail](https://act.hrc.org/page/12937/data/1)
+  - missing: canada_eligible proof
+  - missing: expiry
+  - data-flag: check what personal data it asks for
 - [Free printed 2027 Seed and Spring Bulb catalogues](https://www.veseys.com/ca/request-catalogue/)
   - missing: card_required (unknown is not no card)
   - missing: expiry
@@ -53,6 +60,20 @@ Updated 2026-12-26. This list changes daily. Offers expire, so check the company
 - [Parks Canada free admission for youth 17 and under](https://www.pc.gc.ca/voyage-travel/admission/jeunes-youth)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+- [Peptide Labels free vial label sample pack](https://www.tryspree.com/products/37119-claim-a-free-peptide-labels-custom-vial-label-sample-pack-today)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Turning Point free Heaven bookmark by mail](https://www.tryspree.com/products/37820-claim-a-free-heaven-bookmark-from-turning-point-by-mail)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
 - [Up to 10 free fabric swatches, free delivery in Canada](https://www.couchhaus.com/pages/free-swatches)
   - missing: expiry
 - [Wave Starter free accounting/invoicing](https://www2.waveapps.com/accounting)
