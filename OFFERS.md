@@ -1,16 +1,18 @@
 # Free offers in Canada
 
-Updated 2026-12-27. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-28. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
-## Truly Free (5)
+## Truly Free (7)
 
 - [AI for All: Essentials for Canadians free course + digital badge](https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html)
+- [Breathe Right Extra Strength Tan nasal strip free sample](https://www.breatheright.ca/en/samples/)
 - [East Side Mario's free birthday dinner pasta + cake slice](https://www.eastsidemarios.com/en/faq.html)
+- [Edible Arrangements free cookie in store (Cookie Promotion 2026)](https://www.ediblearrangements.com/pages/promotion-terms-conditions)
 - [Free Missoula travel guide by mail](https://destinationmissoula.org/free-travel-guide)
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (20)
+## Needs Checking (21)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -55,6 +57,10 @@ Updated 2026-12-27. This list changes daily. Offers expire, so check the company
 - [Huggies Hug Box - free diapers and wipes](https://www.huggies.com/en-ca/conditions-apply)
   - missing: card_required (unknown is not no card)
   - data-flag: check what personal data it asks for
+- [Jugo Juice Rewards free small smoothie welcome offer](https://rewards.jugojuice.com/)
+  - missing: purchase_required (unknown is not no)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
 - [Morning Breath Canada free sticker by email request](https://morning-breath.com/policies/terms-of-service)
   - data-flag: check what personal data it asks for
 - [Parks Canada free admission for youth 17 and under](https://www.pc.gc.ca/voyage-travel/admission/jeunes-youth)
@@ -80,7 +86,7 @@ Updated 2026-12-27. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: expiry
 
-## Not Truly Free (28)
+## Not Truly Free (32)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -99,6 +105,27 @@ Updated 2026-12-27. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Butterly Hatch Afternoon Tea / Cardamom Rose try and review](https://www.savealoonie.com/samples-freebies/butterly-free-product-testing/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+- [Butterly Rubbermaid EasyStore food storage containers try and review](https://www.canadianfreestuff.com/butterly-canada/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+- [Butterly Tasty Bistro Butter Sauce try and review](https://www.canadianfreestuff.com/butterly-canada/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
 - [BzzAgent free product testing campaigns](https://budgetstylehub.com/en-us/bzzagent-how-it-works/)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
@@ -198,6 +225,10 @@ Updated 2026-12-27. This list changes daily. Offers expire, so check the company
   - missing: verified_on_company_page (check the company page)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Send Me a Sample free samples via Alexa (Canada)](https://sendmeasample.com/faqs)
+  - apply-maybe: not everyone is picked
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
 - [Sephora Beauty Insider birthday gift (Canada/US)](https://www.sephora.com/ca/en/beauty/loyalty-program)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)

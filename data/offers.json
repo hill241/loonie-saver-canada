@@ -6,23 +6,48 @@
     "category": "library/government/courses",
     "company": "Government of Canada / Amii",
     "data_collected": "Online course; secondary checks Dec 18-22 2026 report no account, login or payment needed to read chapters",
-    "expiry": "No end date stated in Canada.ca release; checked 2026-12-27",
+    "expiry": "No end date stated on company page; rechecked Dec 28, 2026",
     "guaranteed_or_maybe": "guaranteed access, six chapters, digital badge on completion",
     "name": "AI for All: Essentials for Canadians free course + digital badge",
     "notes": "Course site canadians.ailiteracyforall.ca per Canada.ca release. Badge is recognition, not a licence or college credit. Separate paid Amii subscription is not this course.",
     "purchase_required": false,
-    "recorded_on": "2026-12-27",
+    "recorded_on": "2026-12-28",
     "shipping_cost": 0,
     "tags": [
       "truly-free"
     ],
     "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
     "verified_on_company_page": true,
-    "first_seen": "2026-12-27",
+    "first_seen": "2026-12-28",
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "breatheright.ca samples page: free sample sent to your door, one per household, allow up to 4 weeks; AIasur claim Dec 28 accepted, thank-you confirmation, no phone, no card",
+    "card_required": false,
+    "category": "health/personal care",
+    "company": "Breathe Right Canada",
+    "data_collected": "Signup form name/mailing address/email; no phone and no card per AIasur claim Dec 28",
+    "expiry": "No end date stated on company page; rechecked Dec 28, 2026; samples sent monthly per confirmation",
+    "guaranteed_or_maybe": "guaranteed sample while program runs, one per household",
+    "name": "Breathe Right Extra Strength Tan nasal strip free sample",
+    "notes": "Claimed by AIasur Dec 28, 2026, thank-you confirmation, up to 4 weeks. Do not repeat claim.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": 0,
+    "tags": [
+      "truly-free"
+    ],
+    "url": "https://www.breatheright.ca/en/samples/",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "TRULY FREE",
+    "checker_reasons": [],
+    "checker_warnings": [],
+    "last_checked": "2026-12-28"
   },
   {
     "name": "East Side Mario's free birthday dinner pasta + cake slice",
@@ -47,7 +72,32 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Official promotion terms: free cookie at a participating United States or Canada location, in-store only, one per customer per visit, 2026-11-30 through 2026-12-31, while supplies last; no purchase stated in terms",
+    "card_required": false,
+    "category": "food/drink",
+    "company": "Edible Arrangements",
+    "data_collected": "None stated; walk-in at participating store, not web/app/phone/delivery",
+    "expiry": "2026-12-31",
+    "guaranteed_or_maybe": "guaranteed at participating locations while supplies last; call ahead, participation varies",
+    "name": "Edible Arrangements free cookie in store (Cookie Promotion 2026)",
+    "notes": "In-person only, not claimed. Check cookie ingredients for egg before eating; vegetarian household, no egg. Nearest participating store not checked.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": 0,
+    "tags": [
+      "truly-free"
+    ],
+    "url": "https://www.ediblearrangements.com/pages/promotion-terms-conditions",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "TRULY FREE",
+    "checker_reasons": [],
+    "checker_warnings": [],
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -56,23 +106,23 @@
     "category": "stickers/swag/tourism",
     "company": "Destination Missoula",
     "data_collected": "Name, mailing address, email, travel questions; phone optional per aggregator check",
-    "expiry": "No deadline stated on company page; checked 2026-12-27",
+    "expiry": "No end date stated on company page; rechecked Dec 28, 2026",
     "guaranteed_or_maybe": "guaranteed printed guide by mail on form request; download/interactive version also on page",
     "name": "Free Missoula travel guide by mail",
     "notes": "Claimed by AIasur Dec 27, 2026, confirmation guide on the way, no order number. Do not repeat claim.",
     "purchase_required": false,
-    "recorded_on": "2026-12-27",
+    "recorded_on": "2026-12-28",
     "shipping_cost": 0,
     "tags": [
       "truly-free"
     ],
     "url": "https://destinationmissoula.org/free-travel-guide",
     "verified_on_company_page": true,
-    "first_seen": "2026-12-27",
+    "first_seen": "2026-12-28",
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "MR.SUB Rewards birthday free small Classics sub",
@@ -97,7 +147,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -106,23 +156,23 @@
     "category": "library/government/community",
     "company": "Portage la Prairie Regional Library",
     "data_collected": "In person: photo ID and proof of address for applicants over 18; each adult signs own membership",
-    "expiry": "Resident membership valid five years from issue; checked 2026-12-27",
+    "expiry": "Resident membership valid five years from issue; rechecked Dec 28, 2026",
     "guaranteed_or_maybe": "guaranteed for City/RM residents; non-residents pay $20 single / $45 family / $30 block / $10 digital per year",
     "name": "Portage la Prairie Regional Library free resident membership",
     "notes": "Local offer, not Canada-wide. In-person signup by the member; not claimed for HILL.",
     "purchase_required": false,
-    "recorded_on": "2026-12-27",
+    "recorded_on": "2026-12-28",
     "shipping_cost": 0,
     "tags": [
       "truly-free"
     ],
     "url": "https://www.portagelibrary.com/services/block-loan/",
     "verified_on_company_page": true,
-    "first_seen": "2026-12-27",
+    "first_seen": "2026-12-28",
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "2027 OSC Seeds catalogue by mail",
@@ -150,7 +200,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Asana Advanced free trial, no credit card",
@@ -180,7 +230,7 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -209,7 +259,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Canada Action free bumper stickers by mail",
@@ -237,7 +287,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "COBS Club birthday cinnamon bun + half-birthday scone",
@@ -265,7 +315,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free 11-piece wedding stationery sample kit",
@@ -294,7 +344,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free fabric swatch kit (Classic/Bold/Signature/Outdoor/Contemporary)",
@@ -323,7 +373,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": null,
@@ -353,7 +403,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free printed 2027 Seed and Spring Bulb catalogues",
@@ -382,7 +432,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free printed Growing Guide 2027",
@@ -411,7 +461,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free regular coffee or tea, up to 2/day at Swedish Restaurant",
@@ -441,7 +491,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free TENA sample kit (1-4 samples + brochure)",
@@ -472,7 +522,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -502,7 +552,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -532,7 +582,36 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Official rewards page: welcome offer free small smoothie when you register, 1000 points after signing up, free large smoothie birthday bonus",
+    "card_required": null,
+    "category": "food/drink",
+    "company": "Jugo Juice Canada",
+    "data_collected": "Rewards account in app or website; welcome email with details",
+    "expiry": null,
+    "guaranteed_or_maybe": "welcome offer on registration; page also says current program ends May 3 2026 and rewards will not transfer, so live status in Dec 2026 needs confirming",
+    "name": "Jugo Juice Rewards free small smoothie welcome offer",
+    "notes": "Needs checking: whether a purchase is needed to redeem, card asked, and whether the May 3 2026 program-end line means this page is stale. Not joined; birthday window would fall in India trip.",
+    "purchase_required": null,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": 0,
+    "tags": [
+      "lead"
+    ],
+    "url": "https://rewards.jugojuice.com/",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "NEEDS CHECKING",
+    "checker_reasons": [],
+    "checker_warnings": [
+      "missing: purchase_required (unknown is not no)",
+      "missing: card_required (unknown is not no card)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Morning Breath Canada free sticker by email request",
@@ -560,7 +639,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -589,7 +668,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": null,
@@ -622,7 +701,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": null,
@@ -655,7 +734,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Up to 10 free fabric swatches, free delivery in Canada",
@@ -683,7 +762,7 @@
     "checker_warnings": [
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Wave Starter free accounting/invoicing",
@@ -712,7 +791,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "100% cashback free-product offers (natural food/personal care)",
@@ -749,7 +828,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Beauty Insider Birthday Gift (in-store, no purchase)",
@@ -781,7 +860,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Butterly free product trials / brand communities",
@@ -816,7 +895,109 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregators Dec 15-27 2026: Canada, one 100 mL mini can for selected reviewers, oat milk drinks; Butterly campaign page not opened this run",
+    "card_required": null,
+    "category": "food/drink",
+    "company": "Butterly Canada / Hatch Coffee",
+    "data_collected": "Butterly profile and short survey; review expected if selected",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe: selected reviewers only, one flavour assigned",
+    "name": "Butterly Hatch Afternoon Tea / Cardamom Rose try and review",
+    "notes": "Aggregator-only stays unconfirmed. Not applied.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.savealoonie.com/samples-freebies/butterly-free-product-testing/",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregator Dec 2026: open to residents of Canada only, selected advocates get one of two container groups; Butterly campaign page not opened this run",
+    "card_required": null,
+    "category": "household",
+    "company": "Butterly Canada / Rubbermaid",
+    "data_collected": "Butterly profile and qualifying questions; review expected if selected",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe: selected advocates only",
+    "name": "Butterly Rubbermaid EasyStore food storage containers try and review",
+    "notes": "Useful household item if selected. Aggregator-only stays unconfirmed. Not applied.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.canadianfreestuff.com/butterly-canada/",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregator Dec 26 2026: open to residents of Canada only, selected candidates contacted by email; Butterly campaign page not opened this run",
+    "card_required": null,
+    "category": "food/drink",
+    "company": "Butterly Canada / Tasty Bistro",
+    "data_collected": "Butterly profile and short qualifying questions; review expected if selected",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe: selected candidates only",
+    "name": "Butterly Tasty Bistro Butter Sauce try and review",
+    "notes": "Monday food lead. Butter sauce is dairy-based; check ingredients for egg/meat stock before any application. Aggregator-only stays unconfirmed.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.canadianfreestuff.com/butterly-canada/",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-28"
   },
   {
     "name": "BzzAgent free product testing campaigns",
@@ -851,7 +1032,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -885,7 +1066,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -919,7 +1100,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": null,
@@ -956,7 +1137,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Checkout 51 grocery cashback",
@@ -992,7 +1173,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Cube free shirt + stickers for building first data model",
@@ -1024,7 +1205,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Denny's Canada free birthday Build Your Own Grand Slam",
@@ -1057,7 +1238,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1091,7 +1272,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1126,7 +1307,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free product tests (grocery, household, beauty)",
@@ -1160,7 +1341,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Free product trials to try and review (beauty, food, household campaigns)",
@@ -1194,7 +1375,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1225,7 +1406,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Home Tester Club free product tests",
@@ -1260,7 +1441,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1293,7 +1474,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "MyBP sign-up: free appetizer dine-in + free Bandera Pizza Bread online",
@@ -1326,7 +1507,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "P&G Good Everyday Canada coupons/offers",
@@ -1363,7 +1544,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1396,7 +1577,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Seasonal free sample boxes (home, health, beauty, food)",
@@ -1431,7 +1612,38 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Official FAQ: completely free, sends samples within UK, US, Canada, Italy and Germany; ordering via Amazon Alexa or Alexa app only",
+    "card_required": null,
+    "category": "samples by mail",
+    "company": "Send Me a Sample",
+    "data_collected": "Account with registration details and mailing address linked to Alexa; eligibility varies by campaign answers and place",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe: not eligible for all campaigns; allow about 3 weeks delivery",
+    "name": "Send Me a Sample free samples via Alexa (Canada)",
+    "notes": "Alexa-only route, no email/post/phone orders. Not joined; needs Alexa app account linking by HILL himself.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-28",
+    "shipping_cost": 0,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://sendmeasample.com/faqs",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-28",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: card_required (unknown is not no card)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Sephora Beauty Insider birthday gift (Canada/US)",
@@ -1465,7 +1677,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1499,7 +1711,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Starbucks Rewards birthday treat (Canada)",
@@ -1532,7 +1744,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Topbox Circle product testing missions",
@@ -1568,7 +1780,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1602,7 +1814,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "name": "Two single-serve WOWBUTTER samples",
@@ -1635,7 +1847,7 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   },
   {
     "canada_eligible": true,
@@ -1669,6 +1881,6 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-27"
+    "last_checked": "2026-12-28"
   }
 ]
