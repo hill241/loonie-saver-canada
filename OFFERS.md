@@ -1,6 +1,6 @@
 # Free offers in Canada
 
-Updated 2026-12-28. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-29. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
 ## Truly Free (7)
 
@@ -12,7 +12,7 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (21)
+## Needs Checking (22)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -25,6 +25,13 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: expiry
 - [Canada Action free bumper stickers by mail](https://www.canadaaction.ca/bumper-stickers)
   - data-flag: check what personal data it asks for
+- [CeraVe Skin Renewing Super Boost Serum free sample](https://www.cerave.ca/en-ca/skincare/serums/skin-renewing-super-boost-serum)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: purchase_required (unknown is not no)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
 - [COBS Club birthday cinnamon bun + half-birthday scone](https://www.cobsbread.com/pages/terms-conditions)
   - data-flag: check what personal data it asks for
 - [Free 11-piece wedding stationery sample kit](https://www.vistaprint.ca/sample-kits/free-wedding-sample-kit)
@@ -86,7 +93,7 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: expiry
 
-## Not Truly Free (32)
+## Not Truly Free (38)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -95,6 +102,13 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Batiste Powder Dry Shampoo Dark sample via Batiste Insiders](https://www.tryspree.com/products/36362-get-a-free-batiste-powder-dry-shampoo-sample-in-canada)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
 - [Beauty Insider Birthday Gift (in-store, no purchase)](https://www.sephora.com/ca/en/beauty/loyalty-program)
   - a purchase is needed
   - missing: shipping_cost (unknown is not $0)
@@ -172,6 +186,13 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Eminence Organics Holiday Skincare Giveaway](https://www.freebieagent.com/free-sample/34065-eminence-organics-holiday-skincare-giveaway)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: purchase_required (unknown is not no)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
 - [First Book Canada - free membership / free and low-cost books for educators](https://firstbook.org/ca/en/start-here)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
@@ -197,6 +218,9 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Kelseys Kids Eat Free Tuesdays with $2 BGC Canada donation](https://www.kelseys.ca/en/specials/tuesday.html)
+  - a purchase is needed
+  - missing: expiry
 - [My Family Beginnings by Enfamil A+ - Basic (free tier)](https://www.enfamil.ca/pages/info-become-premium)
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
@@ -207,6 +231,12 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+- [Olay scented body care product test via Topbox Circle](https://freebieslovers.com/skincare/test-olay-body-care-topbox-circle/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
 - [P&G Good Everyday Canada coupons/offers](https://www.pg.ca/en-ca/blogs/pg-canada-launches-pg-good-everyday/)
   - a purchase is needed
   - apply-maybe: not everyone is picked
@@ -219,6 +249,11 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
   - data-flag: check what personal data it asks for
+- [Seaflora free seaweed facial sample kit (7 x 2mL + kelp eye masks)](https://seafloraskincare.com/pages/get-a-free-sample)
+  - shipping is charged
+  - shipping costs 5.00
+  - a credit card is asked for
+  - missing: expiry
 - [Seasonal free sample boxes (home, health, beauty, food)](https://www.samplesource.com/privacy.php)
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
@@ -245,6 +280,8 @@ Updated 2026-12-28. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
   - missing: expiry
+- [Tom the Chef Winter Giveaway (KitchenAid mixer and kitchen prizes)](https://www.tomthechef.com/giveaway/winter-giveaway-2026-2027/rules)
+  - apply-maybe: not everyone is picked
 - [Topbox Circle product testing missions](https://topboxcircle.com/)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)

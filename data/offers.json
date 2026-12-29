@@ -22,7 +22,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -47,7 +47,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "East Side Mario's free birthday dinner pasta + cake slice",
@@ -72,7 +72,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -97,7 +97,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -122,7 +122,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "MR.SUB Rewards birthday free small Classics sub",
@@ -147,7 +147,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -172,7 +172,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "2027 OSC Seeds catalogue by mail",
@@ -200,7 +200,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Asana Advanced free trial, no credit card",
@@ -230,7 +230,7 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -259,7 +259,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Canada Action free bumper stickers by mail",
@@ -287,7 +287,39 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Canadian Savers Dec 14, 2026 says CeraVe offering Canadian residents a limited free sample through Topbox Experience; CeraVe Canada product page checked Dec 29 shows product, no sample form",
+    "card_required": null,
+    "category": "beauty/skincare",
+    "company": "CeraVe Canada via Topbox Experience",
+    "data_collected": "Topbox form fields unknown; sample size not specified by aggregators",
+    "expiry": null,
+    "guaranteed_or_maybe": "limited sample while supplies last per aggregators; guaranteed or picked unconfirmed",
+    "name": "CeraVe Skin Renewing Super Boost Serum free sample",
+    "notes": "Aggregator-only sample proof. Missing: live company/Topbox form, shipping, card, data asked, expiry. Serum contains niacinamide and LHA per CeraVe Canada page. Not claimed.",
+    "purchase_required": null,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": null,
+    "tags": [
+      "lead"
+    ],
+    "url": "https://www.cerave.ca/en-ca/skincare/serums/skin-renewing-super-boost-serum",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NEEDS CHECKING",
+    "checker_reasons": [],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: purchase_required (unknown is not no)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "name": "COBS Club birthday cinnamon bun + half-birthday scone",
@@ -315,7 +347,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free 11-piece wedding stationery sample kit",
@@ -344,7 +376,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free fabric swatch kit (Classic/Bold/Signature/Outdoor/Contemporary)",
@@ -373,7 +405,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -403,7 +435,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free printed 2027 Seed and Spring Bulb catalogues",
@@ -432,7 +464,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free printed Growing Guide 2027",
@@ -461,7 +493,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free regular coffee or tea, up to 2/day at Swedish Restaurant",
@@ -491,7 +523,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free TENA sample kit (1-4 samples + brochure)",
@@ -522,7 +554,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -552,7 +584,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -582,7 +614,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -611,7 +643,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Morning Breath Canada free sticker by email request",
@@ -639,7 +671,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -668,7 +700,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -701,7 +733,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -734,7 +766,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Up to 10 free fabric swatches, free delivery in Canada",
@@ -762,7 +794,7 @@
     "checker_warnings": [
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Wave Starter free accounting/invoicing",
@@ -791,7 +823,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "100% cashback free-product offers (natural food/personal care)",
@@ -828,7 +860,41 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregators Dec 2026 say Canadian residents 18+ with brown, auburn or darker-rooted blonde hair; brand form at batisteinsiders.ca reported live Dec 29, 2026 but not opened here",
+    "card_required": null,
+    "category": "beauty/haircare",
+    "company": "Batiste Insiders Canada",
+    "data_collected": "Name, email, mailing address, age confirmation, hair eligibility questions per aggregators; phone need unknown",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe, selected testers get Amazon.ca code for powder dry shampoo sample, feedback expected",
+    "name": "Batiste Powder Dry Shampoo Dark sample via Batiste Insiders",
+    "notes": "Needs company-page proof of Canada terms, shipping/card at Amazon code step, expiry and phone need. Hair-colour eligibility fact not assumed. Not claimed.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.tryspree.com/products/36362-get-a-free-batiste-powder-dry-shampoo-sample-in-canada",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Beauty Insider Birthday Gift (in-store, no purchase)",
@@ -860,7 +926,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Butterly free product trials / brand communities",
@@ -895,7 +961,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -929,7 +995,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -963,7 +1029,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -997,7 +1063,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "BzzAgent free product testing campaigns",
@@ -1032,7 +1098,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1066,7 +1132,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1100,7 +1166,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": null,
@@ -1137,7 +1203,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Checkout 51 grocery cashback",
@@ -1173,7 +1239,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Cube free shirt + stickers for building first data model",
@@ -1205,7 +1271,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Denny's Canada free birthday Build Your Own Grand Slam",
@@ -1238,7 +1304,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1272,7 +1338,41 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregator Dec 12, 2026 says Canada only, free entry, 50 holiday skincare prizes, entries close Dec 30, 2026; official rules not verified, claim page bot-walled per aggregator",
+    "card_required": null,
+    "category": "beauty/skincare giveaway",
+    "company": "Eminence Organics",
+    "data_collected": "Gleam entry email/name/country per aggregator; marketing follow-ups expected",
+    "expiry": "2026-12-30",
+    "guaranteed_or_maybe": "apply-maybe sweepstakes, chance to win, no guaranteed sample",
+    "name": "Eminence Organics Holiday Skincare Giveaway",
+    "notes": "Needs official rules proof: Canada eligibility, province exclusions, card/purchase, prize and data terms. Not entered.",
+    "purchase_required": null,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.freebieagent.com/free-sample/34065-eminence-organics-holiday-skincare-giveaway",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: purchase_required (unknown is not no)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1307,7 +1407,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free product tests (grocery, household, beauty)",
@@ -1341,7 +1441,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Free product trials to try and review (beauty, food, household campaigns)",
@@ -1375,7 +1475,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1406,7 +1506,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Home Tester Club free product tests",
@@ -1441,7 +1541,37 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Company page checked Dec 29, 2026: Tuesdays at participating Kelseys restaurants, kids 12 and under, dine-in only",
+    "card_required": false,
+    "category": "food/restaurant",
+    "company": "Kelseys Original Roadhouse Canada",
+    "data_collected": "None for dine-in offer",
+    "expiry": null,
+    "guaranteed_or_maybe": "guaranteed kids meal Tuesdays with qualifying adult entree and donation, participating locations",
+    "name": "Kelseys Kids Eat Free Tuesdays with $2 BGC Canada donation",
+    "notes": "Not truly free: one free kids meal per adult entree purchase of $18.99 or more plus $2 donation, taxes extra. No child fact assumed for HILL. Not claimed.",
+    "purchase_required": true,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": 0,
+    "tags": [
+      "purchase-required",
+      "lead"
+    ],
+    "url": "https://www.kelseys.ca/en/specials/tuesday.html",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "a purchase is needed"
+    ],
+    "checker_warnings": [
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1474,7 +1604,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "MyBP sign-up: free appetizer dine-in + free Bandera Pizza Bread online",
@@ -1507,7 +1637,40 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregator Dec 29, 2026 says US and Canada, Topbox Circle survey may only appear for matching profiles; company survey page not opened (login)",
+    "card_required": null,
+    "category": "beauty/personal care",
+    "company": "Olay via Topbox Circle",
+    "data_collected": "Topbox account, profile and qualification survey about body-care routine; mailing address if selected",
+    "expiry": "2027-01-04",
+    "guaranteed_or_maybe": "apply-maybe, free scented body care product only if picked, review required",
+    "name": "Olay scented body care product test via Topbox Circle",
+    "notes": "AIasur lead Dec 29. Aggregator-only proof so far; shipping, card and Canada campaign terms unconfirmed on company page. Not claimed.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://freebieslovers.com/skincare/test-olay-body-care-topbox-circle/",
+    "verified_on_company_page": false,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "name": "P&G Good Everyday Canada coupons/offers",
@@ -1544,7 +1707,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1577,7 +1740,39 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Company page checked Dec 29, 2026: free facial kit, $5 flat shipping anywhere in Canada, Canada Post letter mail, not shipping to USA; no province exclusion stated",
+    "card_required": true,
+    "category": "beauty/skincare",
+    "company": "Seaflora Skincare",
+    "data_collected": "Checkout name/mailing address/email and payment for shipping; phone need not stated on page",
+    "expiry": null,
+    "guaranteed_or_maybe": "guaranteed kit while offer runs, one facial type per order",
+    "name": "Seaflora free seaweed facial sample kit (7 x 2mL + kelp eye masks)",
+    "notes": "Kit $0 but shipping $5 Canada, so not truly free. No subscription per company FAQ. Comparable paid sample routine listed $25. Not claimed; charge decision is HILL's.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": 5,
+    "tags": [
+      "shipping-fee",
+      "lead"
+    ],
+    "url": "https://seafloraskincare.com/pages/get-a-free-sample",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "shipping is charged",
+      "shipping costs 5.00",
+      "a credit card is asked for"
+    ],
+    "checker_warnings": [
+      "missing: expiry"
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Seasonal free sample boxes (home, health, beauty, food)",
@@ -1612,7 +1807,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1643,7 +1838,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Sephora Beauty Insider birthday gift (Canada/US)",
@@ -1677,7 +1872,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1711,7 +1906,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Starbucks Rewards birthday treat (Canada)",
@@ -1744,7 +1939,35 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Official rules checked Dec 29, 2026: legal residents of Canada excluding Quebec, 18 or age of majority; no purchase necessary",
+    "card_required": false,
+    "category": "giveaway/kitchen",
+    "company": "Tom the Chef",
+    "data_collected": "Free club/newsletter account, email; optional social follows/comments/referrals for extra entries; mail-in card option",
+    "expiry": "2027-01-28",
+    "guaranteed_or_maybe": "apply-maybe draw, main drawing Jan 29, 2027; Canadian winner must answer skill-testing question",
+    "name": "Tom the Chef Winter Giveaway (KitchenAid mixer and kitchen prizes)",
+    "notes": "Free entry, unlimited free-method entries, purchase does not improve chances. Prize pool about US$1,961.61 per rules summaries. Not entered yet; HILL is in India Jan 13-Mar 5, winner reply window 7 days per summaries, check email while away.",
+    "purchase_required": false,
+    "recorded_on": "2026-12-29",
+    "shipping_cost": 0,
+    "tags": [
+      "apply-maybe",
+      "lead"
+    ],
+    "url": "https://www.tomthechef.com/giveaway/winter-giveaway-2026-2027/rules",
+    "verified_on_company_page": true,
+    "first_seen": "2026-12-29",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [],
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Topbox Circle product testing missions",
@@ -1780,7 +2003,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1814,7 +2037,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "Two single-serve WOWBUTTER samples",
@@ -1847,7 +2070,7 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   },
   {
     "canada_eligible": true,
@@ -1881,6 +2104,6 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-29"
   }
 ]
