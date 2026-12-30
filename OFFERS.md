@@ -1,6 +1,6 @@
 # Free offers in Canada
 
-Updated 2026-12-29. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-30. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
 ## Truly Free (7)
 
@@ -12,7 +12,7 @@ Updated 2026-12-29. This list changes daily. Offers expire, so check the company
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (22)
+## Needs Checking (25)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -43,6 +43,16 @@ Updated 2026-12-29. This list changes daily. Offers expire, so check the company
 - [Free HRC Equality sticker by mail](https://act.hrc.org/page/12937/data/1)
   - missing: canada_eligible proof
   - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Free label material sample pack by mail](https://www.lightninglabels.com/request-material-samples/)
+  - data-flag: check what personal data it asks for
+- [Free LEGO Magazine for kids 5 to 9, five issues a year](https://www.lego.com/en-CA/magazine)
+  - data-flag: check what personal data it asks for
+- [Free NeilMed Sinus Rinse kit after online training](https://freebieslovers.com/free-health-samples/free-neilmed-sinus-rinse-kit/)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
   - data-flag: check what personal data it asks for
 - [Free printed 2027 Seed and Spring Bulb catalogues](https://www.veseys.com/ca/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -93,7 +103,7 @@ Updated 2026-12-29. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: expiry
 
-## Not Truly Free (38)
+## Not Truly Free (40)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -199,6 +209,9 @@ Updated 2026-12-29. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Free Original or Veggie burger coupon with $25 gift card](https://www.harveys.ca/en/giftcards.html)
+  - a purchase is needed
+  - missing: verified_on_company_page (check the company page)
 - [Free product tests (grocery, household, beauty)](https://www.hometesterclub.com/uk/en/faq)
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
@@ -299,6 +312,10 @@ Updated 2026-12-29. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: canada_eligible proof
   - missing: expiry
+- [Up to 3 free pet food samples per order, shipping charged](https://www.petonly.ca/shipping-info)
+  - shipping is charged
+  - shipping costs 9.99
+  - a credit card is asked for
 - [Win Free Purina Pet Food For a Year contest](https://www.purina.ca/contest-rules)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
