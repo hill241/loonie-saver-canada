@@ -1,6 +1,6 @@
 # Free offers in Canada
 
-Updated 2026-12-30. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2026-12-31. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
 ## Truly Free (7)
 
@@ -12,10 +12,14 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (25)
+## Needs Checking (30)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
+- [Anna's Quest free to keep on GOG (homepage banner)](https://www.gog.com/en)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - data-flag: check what personal data it asks for
 - [Asana Advanced free trial, no credit card](https://help.asana.com/s/article/how-to-sign-up-for-a-free-asana-trial)
   - missing: shipping_cost (unknown is not $0)
   - missing: canada_eligible proof
@@ -71,6 +75,9 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
 - [Good Start Baby Club Ready for Baby Pack](https://goodstartbaby.ca/pages/baby-club)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [Halifax Seed 2027 printed catalogue by mail](https://www.halifaxseed.ca/seed-catalogue)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
 - [Huggies Hug Box - free diapers and wipes](https://www.huggies.com/en-ca/conditions-apply)
   - missing: card_required (unknown is not no card)
   - data-flag: check what personal data it asks for
@@ -90,6 +97,9 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
   - missing: verified_on_company_page (check the company page)
   - missing: expiry
   - data-flag: check what personal data it asks for
+- [T&T Seeds 2027 printed catalogue $0.00](https://ttseeds.com/products/2027-catalogue)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
 - [Turning Point free Heaven bookmark by mail](https://www.tryspree.com/products/37820-claim-a-free-heaven-bookmark-from-turning-point-by-mail)
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
@@ -99,11 +109,18 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
   - data-flag: check what personal data it asks for
 - [Up to 10 free fabric swatches, free delivery in Canada](https://www.couchhaus.com/pages/free-swatches)
   - missing: expiry
+- [Up to 8 free Cozey fabric swatches, free delivery Canada](https://cozey.ca/en-ca/learn/how-cozey-swatches-work-canada)
+  - missing: card_required (unknown is not no card)
 - [Wave Starter free accounting/invoicing](https://www2.waveapps.com/accounting)
   - missing: shipping_cost (unknown is not $0)
   - missing: expiry
+- [William Dam Seeds printed catalogue by request](https://www.damseeds.com/pages/request-catalogue)
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - may be closed already
 
-## Not Truly Free (40)
+## Not Truly Free (39)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -196,13 +213,6 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
-- [Eminence Organics Holiday Skincare Giveaway](https://www.freebieagent.com/free-sample/34065-eminence-organics-holiday-skincare-giveaway)
-  - apply-maybe: not everyone is picked
-  - missing: shipping_cost (unknown is not $0)
-  - missing: purchase_required (unknown is not no)
-  - missing: card_required (unknown is not no card)
-  - missing: canada_eligible proof
-  - missing: verified_on_company_page (check the company page)
 - [First Book Canada - free membership / free and low-cost books for educators](https://firstbook.org/ca/en/start-here)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
@@ -316,8 +326,7 @@ Updated 2026-12-30. This list changes daily. Offers expire, so check the company
   - shipping is charged
   - shipping costs 9.99
   - a credit card is asked for
-- [Win Free Purina Pet Food For a Year contest](https://www.purina.ca/contest-rules)
-  - apply-maybe: not everyone is picked
-  - missing: shipping_cost (unknown is not $0)
+- [W.H. Perron 2027 catalogue, $5 shipping fee by mail](https://whperron.com/en/product/catalog-whp-english-2027/)
+  - shipping is charged
+  - shipping costs 5.00
   - missing: card_required (unknown is not no card)
-  - data-flag: check what personal data it asks for
