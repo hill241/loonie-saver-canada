@@ -1,18 +1,18 @@
 # Free offers in Canada
 
-Updated 2026-12-31. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2027-01-01. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
 ## Truly Free (7)
 
 - [AI for All: Essentials for Canadians free course + digital badge](https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html)
 - [Breathe Right Extra Strength Tan nasal strip free sample](https://www.breatheright.ca/en/samples/)
 - [East Side Mario's free birthday dinner pasta + cake slice](https://www.eastsidemarios.com/en/faq.html)
-- [Edible Arrangements free cookie in store (Cookie Promotion 2026)](https://www.ediblearrangements.com/pages/promotion-terms-conditions)
+- [Free LEGO Tropical Parrot build and take home, Jan 10 2027](https://www.lego.com/en-ca/stores/store/richmond-centre)
 - [Free Missoula travel guide by mail](https://destinationmissoula.org/free-travel-guide)
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (30)
+## Needs Checking (29)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -52,6 +52,8 @@ Updated 2026-12-31. This list changes daily. Offers expire, so check the company
   - data-flag: check what personal data it asks for
 - [Free LEGO Magazine for kids 5 to 9, five issues a year](https://www.lego.com/en-CA/magazine)
   - data-flag: check what personal data it asks for
+- [Free LEGO Mini Ferrari F80 build for Insiders 18+, Jan 24 2027](https://www.lego.com/en-ca/stores/store/richmond-centre)
+  - data-flag: check what personal data it asks for
 - [Free NeilMed Sinus Rinse kit after online training](https://freebieslovers.com/free-health-samples/free-neilmed-sinus-rinse-kit/)
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
@@ -78,15 +80,10 @@ Updated 2026-12-31. This list changes daily. Offers expire, so check the company
 - [Halifax Seed 2027 printed catalogue by mail](https://www.halifaxseed.ca/seed-catalogue)
   - missing: shipping_cost (unknown is not $0)
   - missing: card_required (unknown is not no card)
-- [Huggies Hug Box - free diapers and wipes](https://www.huggies.com/en-ca/conditions-apply)
-  - missing: card_required (unknown is not no card)
-  - data-flag: check what personal data it asks for
 - [Jugo Juice Rewards free small smoothie welcome offer](https://rewards.jugojuice.com/)
   - missing: purchase_required (unknown is not no)
   - missing: card_required (unknown is not no card)
   - missing: expiry
-- [Morning Breath Canada free sticker by email request](https://morning-breath.com/policies/terms-of-service)
-  - data-flag: check what personal data it asks for
 - [Parks Canada free admission for youth 17 and under](https://www.pc.gc.ca/voyage-travel/admission/jeunes-youth)
   - missing: card_required (unknown is not no card)
   - missing: expiry
@@ -120,7 +117,7 @@ Updated 2026-12-31. This list changes daily. Offers expire, so check the company
   - missing: expiry
   - may be closed already
 
-## Not Truly Free (39)
+## Not Truly Free (38)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -219,9 +216,6 @@ Updated 2026-12-31. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: expiry
   - data-flag: check what personal data it asks for
-- [Free Original or Veggie burger coupon with $25 gift card](https://www.harveys.ca/en/giftcards.html)
-  - a purchase is needed
-  - missing: verified_on_company_page (check the company page)
 - [Free product tests (grocery, household, beauty)](https://www.hometesterclub.com/uk/en/faq)
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
