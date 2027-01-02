@@ -1,6 +1,6 @@
 # Free offers in Canada
 
-Updated 2027-01-01. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
+Updated 2027-01-02. This list changes daily. Offers expire, so check the company page and the total before claiming. Truly free means $0 item, $0 shipping, no purchase, no card, Canada confirmed.
 
 ## Truly Free (7)
 
@@ -12,7 +12,7 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
 - [MR.SUB Rewards birthday free small Classics sub](https://rewards.mrsub.ca/faq/)
 - [Portage la Prairie Regional Library free resident membership](https://www.portagelibrary.com/services/block-loan/)
 
-## Needs Checking (29)
+## Needs Checking (31)
 
 - [2027 OSC Seeds catalogue by mail](https://www.oscseeds.com/request-catalogue/)
   - missing: card_required (unknown is not no card)
@@ -24,6 +24,13 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
   - missing: shipping_cost (unknown is not $0)
   - missing: canada_eligible proof
   - missing: expiry
+- [BarBurrito Canada app birthday free Churro + Dip or Oreo Churro](https://free.ca/with-a-catch/)
+  - missing: purchase_required (unknown is not no)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
 - [Benjamin Moore Display Chips (paint colour chips)](https://www.benjaminmoore.com/en-ca/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples)
   - missing: card_required (unknown is not no card)
   - missing: expiry
@@ -37,6 +44,10 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
   - missing: verified_on_company_page (check the company page)
   - missing: expiry
 - [COBS Club birthday cinnamon bun + half-birthday scone](https://www.cobsbread.com/pages/terms-conditions)
+  - data-flag: check what personal data it asks for
+- [DAVIDsTEA Frequent Steeper birthday free in-store beverage + 5 points](https://davidstea.com/en-us/pages/frequent-steeper)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
   - data-flag: check what personal data it asks for
 - [Free 11-piece wedding stationery sample kit](https://www.vistaprint.ca/sample-kits/free-wedding-sample-kit)
   - missing: card_required (unknown is not no card)
@@ -117,7 +128,7 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
   - missing: expiry
   - may be closed already
 
-## Not Truly Free (38)
+## Not Truly Free (40)
 
 - [100% cashback free-product offers (natural food/personal care)](https://www.socialnature.com/offers)
   - a purchase is needed
@@ -229,6 +240,12 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
 - [Home Depot Canada Kids Workshops - Build a Claw Machine Bank](https://www.homedepot.ca/en/home/ideas-how-to/workshops.html)
   - apply-maybe: not everyone is picked
   - missing: card_required (unknown is not no card)
+- [Home Tester Club Canada oral care product test, open Jan 2 2027](https://www.hometesterclub.com/uk/en/faq)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: expiry
+  - data-flag: check what personal data it asks for
 - [Home Tester Club free product tests](https://www.hometesterclub.com/uk/en/faq)
   - apply-maybe: not everyone is picked
   - missing: shipping_cost (unknown is not $0)
@@ -305,6 +322,13 @@ Updated 2027-01-01. This list changes daily. Offers expire, so check the company
   - missing: card_required (unknown is not no card)
   - missing: canada_eligible proof
   - missing: expiry
+  - data-flag: check what personal data it asks for
+- [Topbox Circle skincare product test, applications close Jan 10 2027](https://freebieslovers.com/skincare/topbox-circle-skincare-product-test/)
+  - apply-maybe: not everyone is picked
+  - missing: shipping_cost (unknown is not $0)
+  - missing: card_required (unknown is not no card)
+  - missing: canada_eligible proof
+  - missing: verified_on_company_page (check the company page)
   - data-flag: check what personal data it asks for
 - [tpl:map - free attraction passes with Toronto Public Library adult card](https://tpl.ca/using-the-library/services/map/)
   - apply-maybe: not everyone is picked

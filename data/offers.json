@@ -22,7 +22,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -47,7 +47,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "East Side Mario's free birthday dinner pasta + cake slice",
@@ -72,7 +72,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -98,7 +98,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -123,7 +123,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "MR.SUB Rewards birthday free small Classics sub",
@@ -148,7 +148,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -173,7 +173,7 @@
     "checker_verdict": "TRULY FREE",
     "checker_reasons": [],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "2027 OSC Seeds catalogue by mail",
@@ -201,7 +201,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -231,7 +231,7 @@
       "missing: verified_on_company_page (check the company page)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Asana Advanced free trial, no credit card",
@@ -261,7 +261,40 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregators checked Dec 20, 2026 against BarBurrito Canada app rewards say app account with birth date stored gets free churro on birthday; company page not opened in this check, and one older source claimed a $6+ spend before birthday month, so purchase need is disputed.",
+    "card_required": null,
+    "category": "birthday freebies",
+    "company": "BarBurrito Canada",
+    "data_collected": "BarBurrito Canada app account with birth date stored",
+    "expiry": null,
+    "guaranteed_or_maybe": "guaranteed for app members on birthday per aggregators, redemption window unconfirmed (birthday only vs 30 days)",
+    "name": "BarBurrito Canada app birthday free Churro + Dip or Oreo Churro",
+    "notes": "Needs company-page proof of Canada terms, purchase need, card need and redemption window. Birthday Jan 24 falls in India trip for HILL this cycle. Checked Jan 2, 2027.",
+    "purchase_required": null,
+    "recorded_on": "2027-01-02",
+    "shipping_cost": 0,
+    "tags": [
+      "data-flag",
+      "lead"
+    ],
+    "url": "https://free.ca/with-a-catch/",
+    "verified_on_company_page": false,
+    "first_seen": "2027-01-02",
+    "checker_verdict": "NEEDS CHECKING",
+    "checker_reasons": [],
+    "checker_warnings": [
+      "missing: purchase_required (unknown is not no)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "missing: expiry",
+      "data-flag: check what personal data it asks for"
+    ],
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -290,7 +323,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Canada Action free bumper stickers by mail",
@@ -318,7 +351,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -350,7 +383,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "COBS Club birthday cinnamon bun + half-birthday scone",
@@ -378,7 +411,37 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Company Frequent Steeper page and terms: membership for legal residents of Canada or the US; birthday perk is 5 points plus a free in-store beverage of your choice. Checked Jan 2, 2027 via company page search copy; page fetch returned only header, so redemption window unconfirmed.",
+    "card_required": null,
+    "category": "birthday freebies",
+    "company": "DAVIDsTEA",
+    "data_collected": "Free Frequent Steeper membership (opt-in, account alone does not join), email, birthday in profile",
+    "expiry": null,
+    "guaranteed_or_maybe": "guaranteed for members on birthday, in-store only, subject to store availability",
+    "name": "DAVIDsTEA Frequent Steeper birthday free in-store beverage + 5 points",
+    "notes": "No purchase stated for the birthday beverage. Exact redemption window and card need not confirmed on fetched page text. In-store only; birthday Jan 24 falls in India trip for HILL this cycle, so skip joining for this year unless window extends past Mar 5. Checked Jan 2, 2027.",
+    "purchase_required": false,
+    "recorded_on": "2027-01-02",
+    "shipping_cost": 0,
+    "tags": [
+      "data-flag",
+      "lead"
+    ],
+    "url": "https://davidstea.com/en-us/pages/frequent-steeper",
+    "verified_on_company_page": true,
+    "first_seen": "2027-01-02",
+    "checker_verdict": "NEEDS CHECKING",
+    "checker_reasons": [],
+    "checker_warnings": [
+      "missing: card_required (unknown is not no card)",
+      "missing: expiry",
+      "data-flag: check what personal data it asks for"
+    ],
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free 11-piece wedding stationery sample kit",
@@ -407,7 +470,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free fabric swatch kit (Classic/Bold/Signature/Outdoor/Contemporary)",
@@ -436,7 +499,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -466,7 +529,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -494,7 +557,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -522,7 +585,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -551,7 +614,7 @@
     "checker_warnings": [
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -583,7 +646,7 @@
       "missing: verified_on_company_page (check the company page)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free printed 2027 Seed and Spring Bulb catalogues",
@@ -612,7 +675,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free printed Growing Guide 2027",
@@ -641,7 +704,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free regular coffee or tea, up to 2/day at Swedish Restaurant",
@@ -671,7 +734,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free TENA sample kit (1-4 samples + brochure)",
@@ -702,7 +765,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -732,7 +795,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -760,7 +823,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -789,7 +852,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -818,7 +881,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -851,7 +914,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -879,7 +942,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -912,7 +975,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Up to 10 free fabric swatches, free delivery in Canada",
@@ -940,7 +1003,7 @@
     "checker_warnings": [
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -967,7 +1030,7 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Wave Starter free accounting/invoicing",
@@ -996,7 +1059,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1027,7 +1090,7 @@
       "missing: expiry",
       "may be closed already"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "100% cashback free-product offers (natural food/personal care)",
@@ -1064,7 +1127,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1098,7 +1161,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Beauty Insider Birthday Gift (in-store, no purchase)",
@@ -1130,7 +1193,7 @@
       "missing: shipping_cost (unknown is not $0)",
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Butterly free product trials / brand communities",
@@ -1165,7 +1228,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1199,7 +1262,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1233,7 +1296,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1267,7 +1330,7 @@
       "missing: verified_on_company_page (check the company page)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "BzzAgent free product testing campaigns",
@@ -1302,7 +1365,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1336,7 +1399,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1370,7 +1433,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1407,7 +1470,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Checkout 51 grocery cashback",
@@ -1443,7 +1506,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Cube free shirt + stickers for building first data model",
@@ -1475,7 +1538,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Denny's Canada free birthday Build Your Own Grand Slam",
@@ -1508,7 +1571,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1542,7 +1605,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1577,7 +1640,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free product tests (grocery, household, beauty)",
@@ -1611,7 +1674,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Free product trials to try and review (beauty, food, household campaigns)",
@@ -1645,7 +1708,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1676,7 +1739,41 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
+  },
+  {
+    "canada_eligible": true,
+    "canada_evidence": "Company FAQ lists Canada among available countries, free to join, pre-qualifying survey per test, selection email within 1-2 weeks, product delivered 1-3 weeks after selection. A Jan 2, 2027 roundup reported an open oral hygiene test for Canada; the specific test was not confirmed on the company test page in this check.",
+    "card_required": null,
+    "category": "product-testing panels",
+    "company": "Home Tester Club",
+    "data_collected": "Member profile, address if selected, pre-qualifying survey, feedback survey and review",
+    "expiry": null,
+    "guaranteed_or_maybe": "apply-maybe: not everyone is picked",
+    "name": "Home Tester Club Canada oral care product test, open Jan 2 2027",
+    "notes": "Panel already listed generally; this records the reported Jan 2 oral care opening. Shipping and card proof for this specific test missing. Checked Jan 2, 2027.",
+    "purchase_required": false,
+    "recorded_on": "2027-01-02",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "data-flag",
+      "lead"
+    ],
+    "url": "https://www.hometesterclub.com/uk/en/faq",
+    "verified_on_company_page": true,
+    "first_seen": "2027-01-02",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: expiry",
+      "data-flag: check what personal data it asks for"
+    ],
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Home Tester Club free product tests",
@@ -1711,7 +1808,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1741,7 +1838,7 @@
     "checker_warnings": [
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1774,7 +1871,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "MyBP sign-up: free appetizer dine-in + free Bandera Pizza Bread online",
@@ -1807,7 +1904,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": null,
@@ -1840,7 +1937,7 @@
       "missing: canada_eligible proof",
       "missing: verified_on_company_page (check the company page)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "P&G Good Everyday Canada coupons/offers",
@@ -1877,7 +1974,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1910,7 +2007,7 @@
       "missing: card_required (unknown is not no card)",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -1942,7 +2039,7 @@
     "checker_warnings": [
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Seasonal free sample boxes (home, health, beauty, food)",
@@ -1977,7 +2074,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2008,7 +2105,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Sephora Beauty Insider birthday gift (Canada/US)",
@@ -2042,7 +2139,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2076,7 +2173,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Starbucks Rewards birthday treat (Canada)",
@@ -2109,7 +2206,7 @@
       "missing: card_required (unknown is not no card)",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2137,7 +2234,7 @@
       "apply-maybe: not everyone is picked"
     ],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Topbox Circle product testing missions",
@@ -2173,7 +2270,42 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
+  },
+  {
+    "canada_eligible": null,
+    "canada_evidence": "Aggregator says US and Canada, ends Jan 10, 2027, listed Dec 26, 2026; not confirmed on Topbox Circle company page in this check.",
+    "card_required": null,
+    "category": "product-testing panels",
+    "company": "Topbox Circle",
+    "data_collected": "Topbox Circle profile and skincare survey; only selected applicants receive product",
+    "expiry": "2027-01-10",
+    "guaranteed_or_maybe": "apply-maybe: not everyone is picked",
+    "name": "Topbox Circle skincare product test, applications close Jan 10 2027",
+    "notes": "Free if picked per aggregator. Canada, shipping and card proof missing; company-page check still needed before applying. Checked Jan 2, 2027.",
+    "purchase_required": false,
+    "recorded_on": "2027-01-02",
+    "shipping_cost": null,
+    "tags": [
+      "apply-maybe",
+      "data-flag",
+      "lead"
+    ],
+    "url": "https://freebieslovers.com/skincare/topbox-circle-skincare-product-test/",
+    "verified_on_company_page": false,
+    "first_seen": "2027-01-02",
+    "checker_verdict": "NOT TRULY FREE",
+    "checker_reasons": [
+      "apply-maybe: not everyone is picked"
+    ],
+    "checker_warnings": [
+      "missing: shipping_cost (unknown is not $0)",
+      "missing: card_required (unknown is not no card)",
+      "missing: canada_eligible proof",
+      "missing: verified_on_company_page (check the company page)",
+      "data-flag: check what personal data it asks for"
+    ],
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2207,7 +2339,7 @@
       "missing: expiry",
       "data-flag: check what personal data it asks for"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "name": "Two single-serve WOWBUTTER samples",
@@ -2240,7 +2372,7 @@
       "missing: canada_eligible proof",
       "missing: expiry"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2270,7 +2402,7 @@
       "a credit card is asked for"
     ],
     "checker_warnings": [],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   },
   {
     "canada_eligible": true,
@@ -2301,6 +2433,6 @@
     "checker_warnings": [
       "missing: card_required (unknown is not no card)"
     ],
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   }
 ]
